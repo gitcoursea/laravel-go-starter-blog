@@ -1,0 +1,77 @@
+{
+  "schema": "urn:gitcourse:course:1",
+  "id": "laravel-go-starter-blog",
+  "slug": "laravel-go-starter-blog",
+  "locale": "en",
+  "version": "1.0.0",
+  "title": "Laravel Go Starter Website Blog",
+  "summary": "Build a Laravel Go + Entity v3 + SSR html/template blog, verified by a deterministic POSIX checker.",
+  "verifyCommand": "sh verify/run.sh",
+  "outputArtifact": "output/SKILL.md",
+  "platforms": [
+    "github",
+    "sourcecraft",
+    "gitlab",
+    "gitea"
+  ],
+  "dependencies": [
+    "sh",
+    "git"
+  ],
+  "optionalDependencies": [
+    "go>=1.22"
+  ],
+  "steps": [
+    {
+      "id": "01",
+      "slug": "entity-data-model",
+      "file": "steps/01-entity-data-model.md",
+      "title": "Entity v3 Blog Data Model",
+      "artifacts": [
+        "entity/blog.entity.json"
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "migration-and-seeder",
+      "file": "steps/02-migration-and-seeder.md",
+      "title": "SQL Migration & Idempotent Seeder",
+      "artifacts": [
+        "database/migrations/2026_01_01_000001_create_blog_tables.go",
+        "database/seeders/blog_seeder.go"
+      ]
+    },
+    {
+      "id": "03",
+      "slug": "ssr-routes-and-views",
+      "file": "steps/03-ssr-routes-and-views.md",
+      "title": "SSR html/template Blog Routes & Views",
+      "artifacts": [
+        "internal/web/blog.go",
+        "resources/views/layouts/base.html",
+        "resources/views/pages/index.html",
+        "resources/views/pages/post.html"
+      ]
+    },
+    {
+      "id": "04",
+      "slug": "tests-and-ci",
+      "file": "steps/04-tests-and-ci.md",
+      "title": "Feature Tests, Smoke Script & Cross-Platform CI",
+      "artifacts": [
+        "tests/feature/blog_test.go",
+        "starter/ci-smoke.sh",
+        "ci-workflow"
+      ]
+    },
+    {
+      "id": "05",
+      "slug": "competency-skill",
+      "file": "steps/05-competency-skill.md",
+      "title": "Verified Competency Artifact (output/SKILL.md)",
+      "artifacts": [
+        "output/SKILL.md"
+      ]
+    }
+  ]
+}

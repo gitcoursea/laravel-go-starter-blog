@@ -1,0 +1,40 @@
+{
+  "$schema": "urn:smarty-cab:entity:3",
+  "version": 3,
+  "name": "blog",
+  "collections": [
+    {
+      "name": "categories",
+      "title": "Blog categories",
+      "idStrategy": "ulid",
+      "timestamps": true,
+      "fields": [
+        {
+          "name": "slug",
+          "type": "string",
+          "required": true,
+          "unique": true,
+          "minLength": 1,
+          "maxLength": 80
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 120
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "default": ""
+        },
+        {
+          "name": "sortOrder",
+          "type": "integer",
+          "default": 0
+        }
+      ]
+    }
+  ]
+}

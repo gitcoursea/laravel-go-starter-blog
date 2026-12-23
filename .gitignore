@@ -1,0 +1,7 @@
+# Local state (12-factor: config lives in the environment, not in git)
+.env
+.env.local
+*.sqlite
+*.sqlite-journal
+storage/
+bin/
